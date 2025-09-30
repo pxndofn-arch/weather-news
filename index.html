@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weer & News — Mini-app</title>
+  <meta name="description" content="Zoek steden, bekijk het weer en bewaar favorieten. Plus tech news headlines." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="container">
+      <h1>🌤️ Weer & 🗞️ News</h1>
+      <p class="muted">Zoek een stad, bekijk het weer en bewaar favorieten. Headlines via Hacker News.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search">
+      <input id="q" type="search" placeholder="Zoek stad (bijv. Amsterdam)" aria-label="Zoek stad" />
+      <button id="btnSearch">Zoeken</button>
+    </section>
+
+    <section>
+      <h2>Resultaten</h2>
+      <div id="results" class="list"></div>
+    </section>
+
+    <section>
+      <h2>Weer</h2>
+      <div id="weather" class="card muted">Zoek een stad en kies “Toon weer”.</div>
+    </section>
+
+    <section>
+      <h2>Favorieten</h2>
+      <div id="favs" class="list muted">Nog geen favorieten.</div>
+    </section>
+
+    <section>
+      <h2>Tech News (Hacker News)</h2>
+      <div id="news" class="news"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container">
+      <span>© 2025 Emra — Week 2 mini-app</span>
+      <a href="https://github.com/pxndofn-arch/weather-news" target="_blank" rel="noopener">Repo</a>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
