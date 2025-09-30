@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Weer & News — Mini-app</title>
-  <meta name="description" content="Zoek steden, bekijk het weer en bewaar favorieten. Plus tech news headlines." />
+  <meta name="description" content="Zoek steden, bekijk het weer (met 24h grafiek) en bewaar favorieten. Plus tech news headlines." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -23,12 +23,17 @@
 
     <section>
       <h2>Resultaten</h2>
-      <div id="results" class="list"></div>
+      <div id="results" class="list card empty">Typ om te zoeken…</div>
     </section>
 
     <section>
       <h2>Weer</h2>
       <div id="weather" class="card muted">Zoek een stad en kies “Toon weer”.</div>
+      <div class="card">
+        <h3 style="margin:0 0 .5rem">Volgende 24 uur</h3>
+        <canvas id="chart" height="140" aria-label="Temperatuur komende 24 uur"></canvas>
+        <div id="chartHint" class="muted" style="margin-top:.4rem">Nog geen data — kies eerst een stad.</div>
+      </div>
     </section>
 
     <section>
@@ -38,7 +43,7 @@
 
     <section>
       <h2>Tech News (Hacker News)</h2>
-      <div id="news" class="news"></div>
+      <div id="news" class="news card loading"><div class="spinner"></div></div>
     </section>
   </main>
 
